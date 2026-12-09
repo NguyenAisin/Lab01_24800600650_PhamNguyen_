@@ -1,6 +1,6 @@
 # LAB 01 – LẬP TRÌNH TRÊN MÔI TRƯỜNG WINDOWS
 
-##Họ và Tên: Phạm Nguyễn - MSSV: 24800600650
+## Họ và Tên: Phạm Nguyễn - MSSV: 24800600650
 
 ## Nội dung bài tập
 - **Bài tập đầu tiên:** Tính tổng, trung bình cộng, tìm giá trị lớn nhất (MAX) và nhỏ nhất (MIN).
